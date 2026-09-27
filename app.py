@@ -9,7 +9,7 @@ tasks = [
 
 @app.route("/health", methods=["GET"])
 def health():
-    return jsonify({"status": "ok"}), 200
+    return jsonify({"status": "ok", "version": "v2"}), 200
 
 @app.route("/tasks", methods=["GET"])
 def get_tasks():
