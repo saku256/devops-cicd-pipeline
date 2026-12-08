@@ -1,3 +1,10 @@
+import os
+APP_VERSION = os.environ.get("APP_VERSION", "v1")
+
+@app.route("/health", methods=["GET"])
+def health():
+    return jsonify({"status": "ok", "version": APP_VERSION}), 200
+    
 from flask import Flask, jsonify, request
 
 app = Flask(__name__)
