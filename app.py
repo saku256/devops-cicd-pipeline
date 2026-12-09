@@ -1,13 +1,9 @@
 import os
-APP_VERSION = os.environ.get("APP_VERSION", "v1")
-
-@app.route("/health", methods=["GET"])
-def health():
-    return jsonify({"status": "ok", "version": APP_VERSION}), 200
-    
 from flask import Flask, jsonify, request
 
 app = Flask(__name__)
+
+APP_VERSION = os.environ.get("APP_VERSION", "v1")
 
 tasks = [
     {"id": 1, "title": "Set up CI/CD pipeline", "done": False},
@@ -16,7 +12,7 @@ tasks = [
 
 @app.route("/health", methods=["GET"])
 def health():
-    return jsonify({"status": "ok", "version": "v2"}), 200
+    return jsonify({"status": "ok", "version": APP_VERSION}), 200
 
 @app.route("/tasks", methods=["GET"])
 def get_tasks():
@@ -37,3 +33,4 @@ def add_task():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)
+    
