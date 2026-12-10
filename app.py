@@ -3,7 +3,7 @@ from flask import Flask, jsonify, request
 
 app = Flask(__name__)
 
-APP_VERSION = os.environ.get("APP_VERSION", "v1")
+APP_VERSION = os.environ.get("APP_VERSION", "v1.0.0")
 
 tasks = [
     {"id": 1, "title": "Set up CI/CD pipeline", "done": False},
