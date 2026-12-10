@@ -115,4 +115,4 @@ Built to stay within AWS free-tier limits. The ECS service is scaled to **0 desi
 ## Author
 
 **Sakshi Kulkarni**
-[GitHub](https://github.com/saku256) · [LinkedIn](#)
+[GitHub](https://github.com/saku256) · [LinkedIn](www.linkedin.com/in/sakshi-kulkarni-6b5641291)
