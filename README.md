@@ -23,7 +23,7 @@ Every push to `main` runs tests, builds a Docker image, pushes it to Amazon ECR,
             Amazon ECR  ──►  Amazon ECS (Fargate)  ──►  Public endpoint (:5000)
 ```
 
-> 📌 *Add your architecture diagram image here, e.g. `docs/architecture.png`.*
+![Architecture](docs/architecture.png)
 
 ## Tech Stack
 
