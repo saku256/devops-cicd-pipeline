@@ -10,18 +10,6 @@ Every push to `main` runs tests, builds a Docker image, pushes it to Amazon ECR,
 
 ## Architecture
 
-```
- Developer
-    |  git push
-    v
- GitHub  ──►  GitHub Actions
-                 |
-                 |  1. build-and-test      (install deps, start app, curl /health)
-                 |  2. build-and-push-ecr  (docker build, tag :<commit-sha> and :latest, push)
-                 |  3. deploy-to-ecs       (aws ecs update-service --force-new-deployment)
-                 v
-            Amazon ECR  ──►  Amazon ECS (Fargate)  ──►  Public endpoint (:5000)
-```
 
 ![Architecture](docs/architecture.png)
 
